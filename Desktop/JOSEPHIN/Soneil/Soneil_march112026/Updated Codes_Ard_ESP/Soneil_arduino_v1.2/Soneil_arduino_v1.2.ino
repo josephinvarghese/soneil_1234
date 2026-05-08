@@ -475,7 +475,7 @@ else   if(command == "#01110111")
 }
 else   if(command == "#10110111")
 {
-  digitalWrite(2, command.charAt(1) == '1');  // U1/U2
+  digitalWrite(2, command.charAt(1) == '1');  // U1/U2///112345
   digitalWrite(3, command.charAt(2) == '1');
   digitalWrite(4, command.charAt(3) == '1');
   digitalWrite(5, command.charAt(4) == '1');
